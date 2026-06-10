@@ -17,7 +17,7 @@ import java.sql.Statement;
  */
 public class ArapApplication {
 
-  static String host = env("PGHOST", "host.docker.internal");
+  static String host = env("PGHOST", "postgres");
   static String port = env("PGPORT", "5432");
   static String db = env("PGDB", "arap_target");
   static String user = env("PGUSER", "postgres");
